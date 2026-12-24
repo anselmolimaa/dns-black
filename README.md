@@ -2,11 +2,11 @@
 
 Aplicativo Android nativo (Kotlin + Jetpack Compose + Material 3) minimalista em preto OLED para escolher e aplicar servidores DNS de forma **independente para Wi-Fi e Rede Móvel**, com um **Agente inteligente** interno para descobrir, testar e aplicar os melhores DNS em tempo real.
 
-## Download do APK
+## Download do APK (`v1.1.0` • ~1,5 MB)
 
-Baixe a versão mais recente (`v1.1.0`, ~1,5 MB) na página de Releases:
-- **Página da Release**: https://github.com/anselmolimaa/dns-black/releases/tag/v1.1.0
-- **Download direto do APK**: https://github.com/anselmolimaa/dns-black/releases/download/v1.1.0/DNS-Black.apk
+- **Download direto (Android / navegador)**: https://github.com/anselmolimaa/dns-black/raw/main/releases/DNS-Black.apk
+- **Página do arquivo no GitHub**: https://github.com/anselmolimaa/dns-black/blob/main/releases/DNS-Black.apk
+- **SHA-256**: `0c4741c2d497759e1b8b12ee397c1d45f64195d36d6cda065462de60a24e6341`
 
 ## Recursos principais
 
