@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Shield outline -->
+    <path
+        android:fillColor="#00D2A8"
+        android:fillAlpha="0.18"
+        android:pathData="M54,22 L78,31 L78,52 C78,68 67,80 54,86 C41,80 30,68 30,52 L30,31 Z" />
+    <path
+        android:strokeColor="#00D2A8"
+        android:strokeWidth="3.8"
+        android:strokeLineJoin="round"
+        android:pathData="M54,24 L76,32.5 L76,51.5 C76,66.2 66.2,77.2 54,83 C41.8,77.2 32,66.2 32,51.5 L32,32.5 Z" />
+    <!-- Radar / DNS signal arcs -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M54,48 A5,5 0 1,1 53.99,48 Z" />
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M45,59 A11,11 0 0,1 63,59" />
+    <path
+        android:strokeColor="#00D2A8"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M41,45 A15,15 0 0,1 67,45" />
+    <path
+        android:strokeColor="#E2E8F0"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:pathData="M54,57 L54,68" />
+</vector>

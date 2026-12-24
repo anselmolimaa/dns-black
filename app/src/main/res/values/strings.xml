@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">DNS Black</string>
+    <string name="vpn_notification_channel">Serviço DNS Black</string>
+    <string name="vpn_notification_channel_desc">Mantém o DNS personalizado ativo nas redes Wi-Fi e móvel</string>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.DnsAgent" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#050507</item>
+        <item name="android:navigationBarColor">#0C0C10</item>
+        <item name="android:windowBackground">#050507</item>
+    </style>
+</resources>
